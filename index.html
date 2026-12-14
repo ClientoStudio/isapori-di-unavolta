@@ -2,390 +2,298 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>I Sapori di Una Volta - Prodotti Tipici Fossano</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I Sapori di Una Volta | Ingrosso di eccellenze a Fossano · Oro Bianco</title>
+<meta name="description" content="Ingrosso di formaggi DOP, salumi e carni piemontesi a Fossano (CN). Scopri il catalogo e il marchio Oro Bianco: richiedi informazioni o un'offerta.">
+<meta name="theme-color" content="#0e0803">
+<meta property="og:title" content="I Sapori di Una Volta · Oro Bianco">
+<meta property="og:description" content="Ingrosso di eccellenze piemontesi a Fossano (CN).">
+<meta property="og:image" content="oroBianco.png">
+<link rel="icon" href="logoSaporiDiUnaVolta.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","name":"I Sapori di Una Volta","address":{"@type":"PostalAddress","streetAddress":"Via Macallè 7","postalCode":"12045","addressLocality":"Fossano","addressRegion":"CN","addressCountry":"IT"},"telephone":"+390172740452","email":"info@saporidianavolta.it","openingHours":"Mo-Sa 08:00-19:30"}</script>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-    font-family:'Poppins',sans-serif;
-    background:#fdfbf7;
-    color:#2f2f2f;
-    line-height:1.6;
-    overflow-x:hidden;
-}
-
-/* CONTAINER */
-.container{
-    width:100%;
-    max-width:1200px;
-    margin:auto;
-    padding:0 20px;
-}
-
-/* HEADER */
-header{
-    position:fixed;
-    top:0;
-    width:100%;
-    background:#ffffffee;
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid #eee;
-    z-index:1000;
-}
-
-.navbar{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:18px 20px;
-}
-
-.logo h1{
-    font-family:'Crimson Text',serif;
-    font-size:1.6rem;
-    color:#8B4513;
-}
-.logo span{color:#D2B48C}
-
-.nav-menu{
-    display:flex;
-    list-style:none;
-    gap:35px;
-}
-.nav-menu a{
-    text-decoration:none;
-    color:#333;
-    font-weight:500;
-}
-
-.hamburger{
-    display:none;
-    flex-direction:column;
-    gap:5px;
-    cursor:pointer;
-}
-.hamburger span{
-    width:25px;
-    height:3px;
-    background:#8B4513;
-}
-
-/* HERO */
-.hero{
-    margin-top:90px;
-    padding:90px 20px;
-    background:linear-gradient(135deg,#f8f4e9,#e8d9c2);
-    text-align:center;
-}
-
-.hero-title{
-    font-family:'Crimson Text',serif;
-    font-size:2.8rem;
-    color:#8B4513;
-    margin-bottom:20px;
-}
-
-.hero-subtitle{
-    font-size:1.2rem;
-    color:#5a4a3a;
-}
-
-/* PRODOTTI */
-#prodotti{
-    padding:80px 0;
-}
-
-.sezione-titolo{
-    text-align:center;
-    font-family:'Crimson Text',serif;
-    font-size:2.3rem;
-    color:#8B4513;
-}
-
-.sezione-sottotitolo{
-    text-align:center;
-    margin-bottom:50px;
-    color:#777;
-}
-
-.prodotti{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:30px;
-}
-
-.prodotto{
-    background:#fff;
-    border-radius:18px;
-    overflow:hidden;
-    box-shadow:0 10px 35px rgba(0,0,0,0.07);
-    transition:.4s;
-}
-.prodotto:hover{
-    transform:translateY(-8px);
-    box-shadow:0 18px 45px rgba(0,0,0,0.12);
-}
-
-.prodotto img{
-    width:100%;
-    height:220px;
-    object-fit:cover;
-}
-
-.prodotto h3{
-    padding:18px 18px 10px;
-    font-family:'Crimson Text',serif;
-    color:#8B4513;
-}
-
-.prodotto p{
-    padding:0 18px 15px;
-    color:#666;
-    font-size:.95rem;
-}
-
-.prezzo{
-    padding:0 18px 25px;
-    font-weight:700;
-    font-size:1.2rem;
-    color:#8B4513;
-}
-
-/* IN ARRIVO */
-.in-arrivo{
-    grid-column:1/-1;
-    background:#fff;
-    border:3px dashed #D2B48C;
-    border-radius:20px;
-    padding:80px 20px;
-    text-align:center;
-}
-
-.in-arrivo-icon{
-    font-size:4rem;
-    margin-bottom:20px;
-    animation:pulse 2s infinite;
-}
-
-@keyframes pulse{
-    0%,100%{transform:scale(1)}
-    50%{transform:scale(1.15)}
-}
-
-.in-arrivo h3{
-    font-family:'Crimson Text',serif;
-    font-size:2rem;
-    color:#8B4513;
-    margin-bottom:15px;
-}
-
-/* PAGINAZIONE */
-.paginazione{
-    text-align:center;
-    margin-top:50px;
-}
-
-.paginazione button{
-    padding:12px 20px;
-    margin:0 8px;
-    border-radius:30px;
-    background:#f4efe6;
-    color:#8B4513;
-    font-weight:600;
-    border:none;
-    cursor:pointer;
-    transition:.3s;
-}
-
-.paginazione button.attiva,
-.paginazione button:hover{
-    background:#8B4513;
-    color:#fff;
-}
-
-/* CONTATTI */
-#contatti{
-    background:#f8f4e9;
-    padding:80px 0;
-}
-
-.contatti-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:50px;
-    align-items:center;
-}
-
-.contatti-info{
-    background:#fff;
-    padding:40px;
-    border-radius:20px;
-    box-shadow:0 10px 30px rgba(0,0,0,0.08);
-}
-
-.contatti-info p{margin-bottom:18px}
-
-.contatti-info a{
-    color:#8B4513;
-    text-decoration:none;
-    font-weight:600;
-}
-
-.contatti-mappa iframe{
-    width:100%;
-    height:380px;
-    border-radius:20px;
-    border:0;
-}
-
-/* FOOTER */
-footer{
-    background:#2b2b2b;
-    color:#fff;
-    text-align:center;
-    padding:30px 15px;
-    margin-top:60px;
-}
-
-/* RESPONSIVE */
-@media(max-width:900px){
-    .contatti-grid{grid-template-columns:1fr}
-}
-
-@media(max-width:768px){
-    .nav-menu{
-        position:absolute;
-        top:75px;
-        left:0;
-        width:100%;
-        background:#fff;
-        flex-direction:column;
-        align-items:center;
-        padding:30px 0;
-        gap:25px;
-        display:none;
-    }
-    .nav-menu.active{display:flex}
-    .hamburger{display:flex}
-    .hero{padding:70px 20px}
-    .hero-title{font-size:2rem}
-}
+/* Palette dal logo: marrone #44270f · rosso fienile #7f0000 · verde oliva #877229 */
+:root{--bg:#0e0803;--s:#1a0f07;--s2:#251509;--br:#44270f;--red:#a31212;--red2:#7f0000;--g:#c9ae55;--g2:#e6d28c;--t:#f5efe0;--m:#b9a78e;--line:rgba(245,239,224,.1);--wa:#25d366;--e:cubic-bezier(.22,1,.36,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--t);font:400 16px/1.7 'Jost',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.i{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.i.f{fill:currentColor;stroke:none}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60% 50% at 10% 0%,rgba(127,0,0,.28),transparent 70%),radial-gradient(50% 45% at 95% 10%,rgba(135,114,41,.22),transparent 70%)}
+.glow{position:fixed;left:0;top:0;width:340px;height:340px;margin:-170px 0 0 -170px;z-index:5;pointer-events:none;background:radial-gradient(circle,rgba(201,174,85,.12),transparent 65%);opacity:0;transition:opacity .4s}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:0 50%;background:linear-gradient(90deg,var(--red),var(--g));z-index:200}
+header{position:fixed;top:14px;left:0;right:0;z-index:100;display:flex;justify-content:center;padding:0 14px}
+nav#nav{width:100%;max-width:1160px;display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 12px;background:rgba(14,8,3,.92);border:1px solid var(--line);border-radius:99px;backdrop-filter:blur(10px);position:relative;transition:box-shadow .3s}
+nav#nav.sc{box-shadow:0 14px 40px rgba(0,0,0,.6),0 0 0 1px rgba(201,174,85,.25)}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.25rem;line-height:1}
+.logo img{width:44px;height:44px;border-radius:50%;background:var(--t);object-fit:contain;padding:2px}
+.nl{display:flex;align-items:center;gap:28px}.nl a:not(.btn){color:var(--m);font-size:.92rem;font-weight:500;transition:color .2s}.nl a:not(.btn):hover{color:var(--g2)}
+.bur{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--s);cursor:pointer;align-items:center;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:.98rem;padding:15px 28px;border-radius:99px;border:0;cursor:pointer;background:linear-gradient(135deg,var(--red),var(--red2));color:var(--t);box-shadow:0 10px 30px rgba(163,18,18,.35);transition:transform .25s var(--e),box-shadow .25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(163,18,18,.55)}.btn .i{transition:transform .25s}.btn:hover .i{transform:translateX(4px)}
+.btn::after{content:"";position:absolute;top:0;left:0;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transform:translateX(-160%) skewX(-20deg);animation:sh 4.5s ease-in-out infinite}
+@keyframes sh{0%,60%{transform:translateX(-160%) skewX(-20deg)}100%{transform:translateX(480%) skewX(-20deg)}}
+.btn.sm{padding:10px 20px;font-size:.88rem}
+.ghost{display:inline-flex;align-items:center;font-weight:500;padding:15px 28px;border-radius:99px;border:1px solid rgba(245,239,224,.22);transition:border-color .2s,background .2s}.ghost:hover{border-color:var(--g);background:rgba(201,174,85,.1)}
+#hero{position:relative;z-index:1;min-height:94vh;display:flex;align-items:center;padding:130px 6% 70px}
+.hc{max-width:1180px;margin:0 auto;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:7px 16px;border-radius:99px;background:rgba(201,174,85,.1);border:1px solid rgba(201,174,85,.35);color:var(--g2);font-size:.86rem;font-weight:500;margin-bottom:24px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--g);box-shadow:0 0 10px var(--g);animation:pl 2s infinite}@keyframes pl{50%{opacity:.35;transform:scale(.7)}}
+h1{font-size:clamp(2.8rem,6.2vw,5.4rem);margin-bottom:22px}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}h1 .ln>span{display:block;transform:translateY(110%);animation:up .9s var(--e) forwards}h1 .ln:nth-child(2)>span{animation-delay:.12s}@keyframes up{to{transform:none}}
+#rw{color:var(--g);font-style:italic;display:inline-block;transition:opacity .35s,transform .35s}#rw.o{opacity:0;transform:translateY(10px)}
+.hd{font-size:1.12rem;color:var(--m);max-width:540px;margin-bottom:32px}.hd b{color:var(--t);font-weight:500}
+.hb{display:flex;gap:14px;flex-wrap:wrap}
+.fade{opacity:0;animation:fi .9s var(--e) .45s forwards}.fade.b{animation-delay:.65s}@keyframes fi{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hv{perspective:1000px;display:flex;justify-content:center}
+.ts{position:relative;width:100%;max-width:440px;height:480px;transform-style:preserve-3d;transition:transform .2s ease-out}
+.fc{position:absolute;border-radius:22px;overflow:hidden;background:var(--s);border:1px solid rgba(201,174,85,.4);box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.fc1{width:330px;height:330px;top:0;left:0;transform:translateZ(30px);background:#000}.fc1 img{width:100%;height:100%;object-fit:cover}
+.fc2{width:270px;bottom:0;right:0;transform:translateZ(60px);animation:flo 6s ease-in-out infinite}@keyframes flo{50%{translate:0 -10px}}
+.fc2 img{width:100%;height:170px;object-fit:cover}.fc2 div{padding:14px 18px}.fc2 h4{font-size:1.3rem}.fc2 p{font-size:.86rem;color:var(--m);line-height:1.4}
+.mq{position:relative;z-index:1;border-block:1px solid var(--line);background:rgba(26,15,7,.8);padding:20px 0;overflow:hidden;display:flex}
+.mg{flex-shrink:0;display:flex;gap:44px;padding-right:44px;animation:mv 30s linear infinite}.mq:hover .mg{animation-play-state:paused}
+.mg span{white-space:nowrap;font:600 1.35rem 'Cormorant Garamond',serif;color:rgba(245,239,224,.65);display:flex;align-items:center;gap:44px}.mg span::after{content:"✦";color:var(--g);font-size:.8rem}
+@keyframes mv{to{transform:translateX(-100%)}}
+section{position:relative;z-index:1;padding:96px 6%;scroll-margin-top:70px}.ct{max-width:1180px;margin:0 auto}
+.sh{max-width:680px;margin-bottom:44px}.k{display:inline-block;font-size:.92rem;font-weight:500;color:var(--g);margin-bottom:10px}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem);margin-bottom:14px}.ss{color:var(--m)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--e) var(--d,0s),transform .8s var(--e) var(--d,0s)}.rv.in{opacity:1;transform:none}
+/* prodotti */
+.fl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px}
+.fb{padding:10px 22px;border-radius:99px;border:1px solid var(--line);background:var(--s);cursor:pointer;font-weight:500;font-size:.95rem;transition:all .25s}
+.fb:hover{border-color:var(--g)}.fb.a{background:var(--g);border-color:var(--g);color:#1a0f07}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.pc{background:var(--s);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s var(--e),border-color .3s,box-shadow .4s;animation:pop .5s var(--e) both}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}}
+.pc:hover{transform:translateY(-8px);border-color:rgba(201,174,85,.6);box-shadow:0 24px 50px rgba(0,0,0,.5),0 0 40px rgba(201,174,85,.1)}
+.pi{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--br)}.pi img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--e)}.pc:hover .pi img{transform:scale(1.1)}
+.pt{position:absolute;left:12px;top:12px;font-size:.78rem;font-weight:600;padding:4px 12px;border-radius:99px;background:rgba(14,8,3,.85);color:var(--g2);border:1px solid rgba(201,174,85,.35)}
+.pb{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}.pb h3{font-size:1.55rem;margin-bottom:6px}.pb p{color:var(--m);font-size:.94rem;flex:1;margin-bottom:16px}
+.pq{display:flex;align-items:center;justify-content:space-between;padding:11px 18px;border-radius:99px;border:1px solid rgba(201,174,85,.4);color:var(--g2);font-weight:500;cursor:pointer;background:transparent;transition:all .25s}.pq:hover{background:var(--g);color:#1a0f07}
+/* oro bianco */
+#oro{background:linear-gradient(180deg,transparent,rgba(26,15,7,.9) 15%,rgba(26,15,7,.9) 85%,transparent)}
+.og{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.ob{border-radius:26px;overflow:hidden;border:1px solid rgba(201,174,85,.5);box-shadow:0 0 70px rgba(201,174,85,.18),0 30px 70px rgba(0,0,0,.6);background:#000;transition:transform .3s}.ob img{width:100%}
+.ol{list-style:none;margin:22px 0 30px;display:flex;flex-direction:column;gap:12px}.ol li{display:flex;gap:12px;align-items:center}.ol .i{color:var(--g)}
+/* bento + passi */
+.b3,.st{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.bc,.sx{position:relative;overflow:hidden;background:var(--s);border:1px solid var(--line);border-radius:24px;padding:32px 28px;transition:transform .4s var(--e),border-color .3s}
+.bc::after{content:"";position:absolute;inset:0;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(201,174,85,.14),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}.bc:hover::after{opacity:1}.bc:hover{transform:translateY(-6px);border-color:rgba(201,174,85,.5)}
+.ic{width:52px;height:52px;border-radius:15px;display:flex;align-items:center;justify-content:center;color:var(--g);background:rgba(201,174,85,.1);border:1px solid rgba(201,174,85,.3);margin-bottom:20px;transition:all .4s var(--e)}.bc:hover .ic{background:var(--g);color:#1a0f07;transform:rotate(-6deg) scale(1.08)}
+.bc h3,.sx h3{font-size:1.6rem;margin-bottom:8px}.bc p,.sx p{color:var(--m);font-size:.97rem}
+.sx b{display:flex;width:42px;height:42px;border-radius:50%;align-items:center;justify-content:center;background:var(--g);color:#1a0f07;font-weight:600;margin-bottom:16px}
+/* contatti */
+.cd{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;padding:48px;border-radius:30px;border:1px solid rgba(201,174,85,.3);background:radial-gradient(65% 160px at 50% 0%,rgba(201,174,85,.14),transparent 75%),linear-gradient(150deg,#1f1209,#0b0602);box-shadow:0 30px 70px rgba(0,0,0,.5)}.cd>*{min-width:0}
+.cl{display:flex;flex-direction:column;gap:11px;margin:24px 0}
+.cp{display:flex;align-items:center;gap:14px;padding:13px 16px;border-radius:18px;background:rgba(245,239,224,.03);border:1px solid var(--line);transition:transform .25s var(--e),border-color .25s}.cp:hover{transform:translateX(5px);border-color:var(--g)}.cp.w:hover{border-color:var(--wa)}
+.cpi{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:rgba(201,174,85,.14);color:var(--g)}.w .cpi{background:rgba(37,211,102,.15);color:var(--wa)}
+.cpm{display:flex;flex-direction:column;min-width:0;flex:1}.cpm small{font-size:.78rem;color:var(--m)}.cpm span{font-weight:500;overflow-wrap:anywhere}
+.mp{width:100%;height:200px;border:0;border-radius:18px;filter:grayscale(.4) contrast(1.05)}
+.fs{display:flex;flex-direction:column;gap:18px}.r2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+input,select,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(245,239,224,.2);padding:13px 4px;color:var(--t);font:inherit;font-size:16px;outline:none;border-radius:0;-webkit-appearance:none;appearance:none;transition:border-color .25s,box-shadow .25s}
+input::placeholder,textarea::placeholder{color:var(--m)}select{cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b9a78e' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 4px center}select option{background:#1a0f07}
+input:focus,select:focus,textarea:focus{border-bottom-color:var(--g);box-shadow:0 1px 0 0 var(--g)}textarea{height:72px;resize:none}.fe{border-bottom-color:#ef4444!important;box-shadow:0 1px 0 0 #ef4444!important}
+.pv{display:flex;align-items:center;gap:12px;font-size:.92rem;color:var(--m);cursor:pointer}.pv input{position:absolute;opacity:0;width:0;height:0}
+.sw{position:relative;width:42px;height:24px;border-radius:99px;background:rgba(245,239,224,.1);border:1px solid rgba(245,239,224,.2);flex-shrink:0;transition:all .25s}.sw::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:var(--t);transition:transform .25s var(--e),background .25s}
+.pv input:checked+.sw{background:rgba(201,174,85,.3);border-color:var(--g)}.pv input:checked+.sw::after{transform:translateX(18px);background:var(--g)}.pv input:focus-visible+.sw{outline:2px solid var(--g);outline-offset:3px}.pv.err .sw{border-color:#ef4444}
+.pv a{color:var(--g2);text-decoration:underline;text-underline-offset:3px}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:40px 6% 96px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;color:var(--m);font-size:.92rem}
+footer .nv{display:flex;gap:22px;flex-wrap:wrap}footer a:hover{color:var(--g2)}
+.wab{position:fixed;bottom:20px;right:20px;z-index:300;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(37,211,102,.4);transition:transform .3s var(--e)}.wab:hover{transform:scale(1.1)}.wab .i{width:30px;height:30px}
+.wab.call{background:var(--red)}
+#toast{position:fixed;bottom:92px;right:20px;left:20px;max-width:380px;margin-left:auto;background:var(--g);color:#1a0f07;padding:14px 20px;border-radius:12px;font-weight:600;opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s;z-index:400}#toast.err{background:#ef4444;color:#fff}
+.mo{display:none;position:fixed;inset:0;background:rgba(8,4,1,.92);z-index:500;align-items:center;justify-content:center;padding:20px}.mo.open{display:flex}
+.mx{background:var(--s);border:1px solid var(--line);border-radius:24px;max-width:560px;width:100%;padding:32px;position:relative}.mx h3{font-size:1.8rem;margin-bottom:12px}.mx p{color:var(--m);font-size:.95rem}
+.mx button{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:50%;border:0;cursor:pointer;background:rgba(245,239,224,.1)}
+@media(max-width:960px){.hc,.og,.cd,.b3,.st{grid-template-columns:1fr}.hv{margin-top:10px}.cd{padding:30px 20px;gap:28px}}
+@media(max-width:760px){.bur{display:flex}.nl{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;gap:6px;padding:20px;background:rgba(14,8,3,.98);border:1px solid var(--line);border-radius:24px}.nl.open{display:flex}.nl a:not(.btn){padding:10px;font-size:1.1rem}}
+@media(max-width:640px){section{padding:56px 18px}#hero{padding:104px 18px 40px;min-height:auto}.r2{grid-template-columns:1fr;gap:14px}.ts{height:auto;display:flex;flex-direction:column;gap:14px;transform:none!important}.fc{position:relative;width:100%!important;height:auto;transform:none}.fc1 img{aspect-ratio:1}.fc2{display:none}.glow{display:none}.pg{grid-template-columns:1fr 1fr;gap:12px}.pb{padding:14px}.pb h3{font-size:1.25rem}.pb p{display:none}.pq{padding:9px 14px;font-size:.88rem}.sh{margin-bottom:26px}.bc,.sx{padding:24px 20px}.fl{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding:0 18px 6px}.fb{white-space:nowrap}footer{flex-direction:column;text-align:center;padding-bottom:90px}.btn,.ghost{width:100%}}
+@media(max-width:380px){.pg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}h1 .ln>span{transform:none}.fade,.rv{opacity:1;transform:none}}
 </style>
 </head>
-
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="ar" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="ml" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+<symbol id="ph" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="ck" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="st" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1z"/></symbol>
+<symbol id="tk" viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></symbol>
+<symbol id="hd" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="wa" viewBox="0 0 32 32"><path d="M16 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.25.59 4.45 1.71 6.39L3.1 28.8l6.58-1.72c1.88 1.02 4.01 1.56 6.32 1.56h.01c7.06 0 12.8-5.74 12.8-12.8 0-3.42-1.33-6.64-3.75-9.05A12.71 12.71 0 0 0 16 3.2zm5.84 15.3c-.32-.16-1.89-.93-2.19-1.04-.29-.11-.51-.16-.72.16-.21.32-.83 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.89-1.78-2.21-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.99-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.67.77.24 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/></symbol>
+</svg>
+<div id="bar"></div><div class="bg"></div><div class="glow" id="glow"></div>
 
-<header>
-<div class="navbar container">
-    <div class="logo">
-        <h1>I Sapori <span>di Una Volta</span></h1>
-    </div>
+<header><nav id="nav" aria-label="Principale">
+<a href="#hero" class="logo"><img src="logoSaporiDiUnaVolta.png" alt="Logo I Sapori di Una Volta"><span>I Sapori di Una Volta</span></a>
+<button class="bur" id="bur" aria-label="Apri il menu" aria-expanded="false"><svg class="i"><use href="#x"/></svg></button>
+<div class="nl" id="nl"><a href="#prodotti">Prodotti</a><a href="#oro">Oro Bianco</a><a href="#perche">Perché noi</a><a href="#contatti" class="btn sm">Richiedi informazioni</a></div>
+</nav></header>
 
-    <ul class="nav-menu" id="menu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#prodotti">Prodotti</a></li>
-        <li><a href="#contatti">Contatti</a></li>
-    </ul>
-
-    <div class="hamburger" id="hamburger">
-        <span></span><span></span><span></span>
-    </div>
+<section id="hero"><div class="hc">
+<div>
+<div class="pill fade"><span class="dot"></span>Ingrosso di eccellenze · Fossano (CN)</div>
+<h1><span class="ln"><span>Il gusto di una volta,</span></span><span class="ln"><span>scelto per <em id="rw">la tua tavola.</em></span></span></h1>
+<p class="hd fade"><b>Formaggi DOP, salumi e carni del Piemonte</b>, selezionati con passione e consegnati a ristoranti, botteghe e gastronomie. Scopri il catalogo e il marchio Oro Bianco.</p>
+<div class="hb fade b"><a href="#prodotti" class="btn mag">Sfoglia il catalogo <svg class="i"><use href="#ar"/></svg></a><a href="#contatti" class="ghost">Richiedi un'offerta</a></div>
 </div>
-</header>
+<div class="hv fade b"><div class="ts" id="ts">
+<div class="fc fc1"><img src="oroBianco.png" alt="Marchio Oro Bianco"></div>
+<div class="fc fc2"><img src="Tagliere%20Salumi.jpg" alt="Tagliere di salumi piemontesi"><div><h4>Tagliere Salumi</h4><p>Tradizione piemontese, pronta per essere servita.</p></div></div>
+</div></div>
+</div></section>
 
-<section id="home" class="hero">
-<h2 class="hero-title">La Tradizione del Gusto Piemontese</h2>
-<p class="hero-subtitle">
-Salumi e formaggi selezionati con passione<br>
-Qualità artigianale nel cuore di Fossano
-</p>
-</section>
+<div class="mq" aria-hidden="true"><div class="mg" id="mg"><span>Bra DOP</span><span>Castelmagno DOP</span><span>Crudo di Cuneo DOP</span><span>Bitto DOP</span><span>Fontina</span><span>Salame Piemontese</span><span>Costata di vitello</span></div></div>
 
-<section id="prodotti" class="container">
-<h2 class="sezione-titolo">Il Nostro Catalogo</h2>
-<p class="sezione-sottotitolo">Scopri i nostri prodotti</p>
+<section id="prodotti"><div class="ct">
+<div class="sh rv"><span class="k">Il catalogo</span><h2>Le nostre eccellenze, una per una.</h2><p class="ss">Scegli una categoria e chiedi subito disponibilità e condizioni di fornitura per il prodotto che ti interessa.</p></div>
+<div class="fl rv" id="fl" role="tablist"></div>
+<div class="pg" id="pg" aria-live="polite"></div>
+</div></section>
 
-<div class="prodotti" id="griglia-prodotti"></div>
+<section id="oro"><div class="ct og">
+<div class="ob rv" id="obx"><img src="oroBianco.png" alt="Oro Bianco, marchio registrato di I Sapori di Una Volta" loading="lazy"></div>
+<div class="rv" style="--d:.1s"><span class="k">Il nostro marchio registrato</span><h2>Oro Bianco, il nome che garantisce il gusto.</h2>
+<p class="ss">Oro Bianco è il marchio con cui I Sapori di Una Volta firma le sue selezioni migliori: prodotti scelti uno a uno, per chi vuole portare in tavola qualità riconoscibile.</p>
+<ul class="ol"><li><svg class="i"><use href="#ok"/></svg>Selezione attenta di formaggi, salumi e carni</li><li><svg class="i"><use href="#ok"/></svg>Filiera piemontese e prodotti DOP</li><li><svg class="i"><use href="#ok"/></svg>Un unico fornitore per tutto il banco</li></ul>
+<a href="#contatti" class="btn" data-p="Marchio Oro Bianco">Scopri Oro Bianco <svg class="i"><use href="#ar"/></svg></a></div>
+</div></section>
 
-<div class="paginazione">
-<button type="button" class="pag-link attiva" data-page="1">1</button>
-<button type="button" class="pag-link" data-page="2">2</button>
+<section id="perche" style="padding-top:30px"><div class="ct">
+<div class="sh rv"><span class="k">Perché sceglierci</span><h2>Dalla nostra bottega alla tua attività.</h2></div>
+<div class="b3">
+<div class="bc rv"><div class="ic"><svg class="i"><use href="#st"/></svg></div><h3>Qualità selezionata</h3><p>Ogni prodotto è scelto per sapore e provenienza: solo ciò che serviremmo noi.</p></div>
+<div class="bc rv" style="--d:.08s"><div class="ic"><svg class="i"><use href="#hd"/></svg></div><h3>Tradizione piemontese</h3><p>Ricette e stagionature della nostra terra, dal cuore di Fossano.</p></div>
+<div class="bc rv" style="--d:.16s"><div class="ic"><svg class="i"><use href="#tk"/></svg></div><h3>Fornitura su misura</h3><p>Quantità, formati e consegne concordati in base alle esigenze della tua attività.</p></div>
+</div></div></section>
+
+<section style="padding-top:20px"><div class="ct">
+<div class="sh rv"><span class="k">Come ordinare</span><h2>Tre passi, nessuna complicazione.</h2></div>
+<div class="st">
+<div class="sx rv"><b>1</b><h3>Scegli</h3><p>Sfoglia il catalogo e indica i prodotti che ti servono.</p></div>
+<div class="sx rv" style="--d:.1s"><b>2</b><h3>Contattaci</h3><p>Scrivici dal modulo, chiamaci o passa in negozio: rispondiamo in giornata.</p></div>
+<div class="sx rv" style="--d:.2s"><b>3</b><h3>Ricevi</h3><p>Concordiamo quantità e consegna, e la qualità arriva da te.</p></div>
+</div></div></section>
+
+<section id="contatti" style="padding-top:20px"><div class="ct"><div class="cd rv">
+<div>
+<span class="k">Contatti</span><h2 style="font-size:clamp(2rem,3.6vw,2.9rem)">Parliamo della tua fornitura.</h2>
+<p class="ss">Compila il modulo oppure scegli il canale che preferisci.</p>
+<div class="cl">
+<a class="cp w" id="cwa" href="#" target="_blank" rel="noopener" hidden><div class="cpi"><svg class="i f"><use href="#wa"/></svg></div><div class="cpm"><small>Scrivici su WhatsApp</small><span id="cwat"></span></div><svg class="i"><use href="#ar"/></svg></a>
+<a class="cp" href="tel:+390172740452"><div class="cpi"><svg class="i"><use href="#ph"/></svg></div><div class="cpm"><small>Chiama</small><span>+39 0172 740452</span></div><svg class="i"><use href="#ar"/></svg></a>
+<a class="cp" href="mailto:info@saporidianavolta.it"><div class="cpi"><svg class="i"><use href="#ml"/></svg></div><div class="cpm"><small>Scrivi una email</small><span>info@saporidianavolta.it</span></div><svg class="i"><use href="#ar"/></svg></a>
+<a class="cp" href="https://www.google.com/maps/search/?api=1&query=Via+Macall%C3%A8+7+Fossano" target="_blank" rel="noopener"><div class="cpi"><svg class="i"><use href="#pin"/></svg></div><div class="cpm"><small>Banco Alimentare Restuccia Simone</small><span>Via Macallè 7, 12045 Fossano (CN)</span></div><svg class="i"><use href="#ar"/></svg></a>
+<div class="cp"><div class="cpi"><svg class="i"><use href="#ck"/></svg></div><div class="cpm"><small>Orari</small><span>Lun–Sab 8:00–19:30 · Domenica chiuso</span></div></div>
 </div>
-</section>
+<iframe class="mp" title="Mappa" loading="lazy" src="https://www.google.com/maps?q=Via+Macall%C3%A8+7+Fossano&output=embed"></iframe>
+</div>
+<form id="cf" class="fs" novalidate>
+<div class="r2"><input type="text" id="nome" placeholder="Il tuo nome *" autocomplete="name" aria-label="Nome" required><input type="text" id="att" placeholder="Attività (es. Ristorante)" aria-label="Attività"></div>
+<div class="r2"><input type="email" id="email" placeholder="La tua email *" autocomplete="email" aria-label="Email" required><input type="tel" id="tel" placeholder="Telefono" autocomplete="tel" aria-label="Telefono"></div>
+<select id="prod" aria-label="Cosa ti interessa"></select>
+<textarea id="msg" placeholder="Quantità, esigenze, note..." aria-label="Messaggio"></textarea>
+<label class="pv" id="pvl"><input type="checkbox" id="priv"><span class="sw" aria-hidden="true"></span><span>Accetto la <a href="#" id="pp">Privacy Policy</a></span></label>
+<button type="submit" class="btn">Invia la richiesta <svg class="i"><use href="#ar"/></svg></button>
+</form>
+</div></div></section>
 
-<section id="contatti">
-<div class="container">
-<h2 class="sezione-titolo">Contattaci</h2>
-<div class="contatti-grid">
-<div class="contatti-info">
-<p><strong>I Sapori di Una Volta</strong><br>Banco Alimentare Restuccia Simone</p>
-<p><strong>📞</strong> <a href="tel:+390172740452">+39 0172 740452</a></p>
-<p><strong>✉️</strong> <a href="mailto:info@saporidianavolta.it">info@saporidianavolta.it</a></p>
-<p><strong>📍</strong><br>Via Macallè 7<br>12045 Fossano (CN) - Piemonte</p>
-<p><strong>🕒</strong><br>Lun–Sab 8:00–19:30<br>Domenica chiuso</p>
-</div>
-<div class="contatti-mappa">
-<iframe src="https://www.google.com/maps?q=Via+Macallè+7+Fossano&output=embed"></iframe>
-</div>
-</div>
-</div>
-</section>
+<footer><div><strong style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--t)">I Sapori di Una Volta</strong><br>Ingrosso di eccellenze · Fossano (CN)</div>
+<div class="nv"><a href="#prodotti">Prodotti</a><a href="#oro">Oro Bianco</a><a href="#contatti">Contatti</a><a href="#" id="pp2">Privacy</a></div>
+<div>© 2026 I Sapori di Una Volta · Oro Bianco è un marchio registrato</div></footer>
 
-<footer>
-<p>© 2026 I Sapori di Una Volta - Tutti i diritti riservati</p>
-</footer>
+<a href="tel:+390172740452" class="wab call" id="wab" aria-label="Chiamaci"><svg class="i"><use href="#ph"/></svg></a>
+<div id="toast" role="status"></div>
+<div class="mo" id="mo"><div class="mx"><button type="button" id="mc" aria-label="Chiudi">✕</button><h3>Privacy Policy</h3><p><strong style="color:var(--t)">Titolare:</strong> I Sapori di Una Volta — Via Macallè 7, 12045 Fossano (CN) · info@saporidianavolta.it<br><br>I dati inseriti nel modulo sono usati esclusivamente per rispondere alla tua richiesta. Puoi chiederne la cancellazione in qualsiasi momento scrivendo alla nostra email.</p></div></div>
 
 <script>
-const prodotti=[
-{nome:"Assortimento Completo",prezzo:"€18,50",img:"Assortimento salumi e formaggi.jpg",desc:"Perfetto per aperitivi e taglieri misti piemontesi."},
-{nome:"Bitto DOP",prezzo:"€16,90/kg",img:"Bitto.jfif",desc:"Formaggio stagionato dal gusto intenso."},
-{nome:"Bra DOP",prezzo:"€12,90/kg",img:"BraDop.jpg",desc:"Saporito e versatile, re dei formaggi cuneesi."},
-{nome:"Caprino Fresco",prezzo:"€11,50/kg",img:"Caprino.jpg",desc:"Morbido e aromatico, ideale con miele."},
-{nome:"Castelmagno DOP",prezzo:"€22,00/kg",img:"Castelmagno.jpg",desc:"Gioiello di Cuneo, gusto unico e persistente."},
-{nome:"Crudo di Cuneo DOP",prezzo:"€24,90/kg",img:"Crudo Cuneo.jpg",desc:"Prosciutto crudo dolce e magro."}
+(function(){
+/* ===== CONFIGURAZIONE: modifica qui ===== */
+var CFG={
+  wa:"",            // numero WhatsApp con prefisso, es. "393401234567". Se vuoto, il pulsante fisso chiama il telefono
+  formKey:"",       // chiave gratuita di web3forms.com per ricevere i moduli via email. Se vuota si apre il client email
+  email:"info@saporidianavolta.it",
+  tel:"+390172740452"
+};
+var CAT=["Tutti","Formaggi","Salumi","Carni","Assortimenti"];
+var P=[
+["Bra DOP","Formaggi","BraDop.jpg","Saporito e versatile, il re dei formaggi cuneesi."],
+["Castelmagno DOP","Formaggi","Castelmagno.jpg","Gioiello di Cuneo, dal gusto unico e persistente."],
+["Bitto DOP","Formaggi","Bitto.jpg","Formaggio stagionato dal gusto intenso e profondo."],
+["Fontina","Formaggi","Fontina.jpg","Dolce e fondente, ideale a tavola e in cucina."],
+["Caprino Fresco","Formaggi","Caprino.jpg","Morbido e aromatico, perfetto con un filo di miele."],
+["Formaggi Piemontesi Assortiti","Assortimenti","Formaggi Piemontesi Assortiti.jpg","Una selezione dei nostri formaggi più rappresentativi."],
+["Crudo di Cuneo DOP","Salumi","Crudo Cuneo.jpg","Prosciutto crudo dolce e magro, dal sapore delicato."],
+["Salame Piemontese","Salumi","Salame Piemontese.jpg","Impasto tradizionale, profumato e ben speziato."],
+["Pancetta","Salumi","Pancetta.jpg","Sapida e fragrante, per taglieri e ricette di casa."],
+["Prosciutto Cotto","Salumi","Prosciutto cotto.jpg","Tenero e saporito, cotto lentamente come una volta."],
+["Tagliere Salumi","Assortimenti","Tagliere Salumi.jpg","Il meglio dei salumi piemontesi, pronto da servire."],
+["Assortimento Salumi e Formaggi","Assortimenti","Assortimento salumi e formaggi.jpg","Perfetto per aperitivi e taglieri misti piemontesi."],
+["Costata di Vitello","Carni","CostataDivitello.png","Taglio pregiato, tenero e ricco di sapore."]
 ];
-
-function mostraPagina(p){
-const griglia=document.getElementById("griglia-prodotti");
-griglia.innerHTML="";
-if(p===1){
-prodotti.forEach(prod=>{
-griglia.innerHTML+=`
-<div class="prodotto">
-<img src="${prod.img}" alt="${prod.nome}">
-<h3>${prod.nome}</h3>
-<p>${prod.desc}</p>
-<div class="prezzo">${prod.prezzo}</div>
-</div>`;
-});
-}else{
-griglia.innerHTML=`
-<div class="in-arrivo">
-<div class="in-arrivo-icon">🚀</div>
-<h3>Nuovi Prodotti in Arrivo</h3>
-<p>Stiamo selezionando nuove eccellenze gastronomiche piemontesi.</p>
-</div>`;
-}
-}
-
-document.querySelectorAll(".pag-link").forEach(btn=>{
-btn.addEventListener("click",function(){
-document.querySelectorAll(".pag-link").forEach(b=>b.classList.remove("attiva"));
-this.classList.add("attiva");
-mostraPagina(parseInt(this.dataset.page));
-document.getElementById("prodotti").scrollIntoView({behavior:"smooth"});
-});
-});
-
-mostraPagina(1);
-
-document.getElementById("hamburger").addEventListener("click",()=>{
-document.getElementById("menu").classList.toggle("active");
-});
+var $=function(i){return document.getElementById(i)},fine=matchMedia('(hover:hover)').matches,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var tt;function toast(m,er){var t=$('toast');t.textContent=m;t.className=er?'err':'';t.style.opacity=1;t.style.transform='none';clearTimeout(tt);tt=setTimeout(function(){t.style.opacity=0;t.style.transform='translateY(10px)'},4500)}
+/* marquee */
+var mg=$('mg'),c=mg.cloneNode(true);c.removeAttribute('id');mg.parentNode.appendChild(c);
+/* parola rotante */
+var W=["la tua tavola.","il tuo ristorante.","la tua bottega.","il tuo banco."],wi=0,rw=$('rw');
+setInterval(function(){if(document.hidden)return;rw.classList.add('o');setTimeout(function(){wi=(wi+1)%W.length;rw.textContent=W[wi];rw.classList.remove('o')},350)},3400);
+/* menu mobile */
+var bur=$('bur'),nl=$('nl');
+function tg(o){nl.classList.toggle('open',o);bur.setAttribute('aria-expanded',o)}
+bur.onclick=function(){tg(!nl.classList.contains('open'))};nl.addEventListener('click',function(e){if(e.target.closest('a'))tg(false)});
+/* scroll */
+var bar=$('bar'),nav=$('nav'),tk=false;
+addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')';nav.classList.toggle('sc',scrollY>20);tk=false})},{passive:true});
+/* reveal */
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+/* effetti desktop */
+if(fine&&!rm){
+var g=$('glow'),gt=false;addEventListener('pointermove',function(e){g.style.opacity=1;if(gt)return;gt=true;requestAnimationFrame(function(){g.style.transform='translate3d('+e.clientX+'px,'+e.clientY+'px,0)';gt=false})},{passive:true});
+var ts=$('ts'),hero=$('hero');
+hero.addEventListener('pointermove',function(e){if(innerWidth<641)return;var r=ts.getBoundingClientRect();ts.style.transform='rotateY('+((e.clientX-r.left)/r.width-.5)*14+'deg) rotateX('+-((e.clientY-r.top)/r.height-.5)*14+'deg)'});
+hero.addEventListener('pointerleave',function(){ts.style.transform=''});
+document.querySelectorAll('.mag').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.18+'px,'+(e.clientY-r.top-r.height/2)*.3+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})});
+document.querySelectorAll('.bc').forEach(function(k){k.addEventListener('pointermove',function(e){var r=k.getBoundingClientRect();k.style.setProperty('--mx',e.clientX-r.left+'px');k.style.setProperty('--my',e.clientY-r.top+'px')})})}
+/* catalogo */
+var fl=$('fl'),pg=$('pg'),sel=$('prod');
+CAT.forEach(function(n,i){var b=document.createElement('button');b.type='button';b.className='fb'+(i?'':' a');b.textContent=n;b.setAttribute('role','tab');b.onclick=function(){fl.querySelectorAll('.fb').forEach(function(x){x.classList.remove('a')});b.classList.add('a');show(n)};fl.appendChild(b)});
+function show(cat){pg.innerHTML='';P.forEach(function(p,i){if(cat!=='Tutti'&&p[1]!==cat)return;
+var d=document.createElement('article');d.className='pc';d.style.animationDelay=(pg.children.length*.05)+'s';
+d.innerHTML='<div class="pi"><img src="'+encodeURI(p[2])+'" alt="'+p[0]+'" loading="lazy" decoding="async"><span class="pt">'+p[1]+'</span></div><div class="pb"><h3>'+p[0]+'</h3><p>'+p[3]+'</p><button type="button" class="pq" data-i="'+i+'">Richiedi info <svg class="i"><use href="#ar"/></svg></button></div>';pg.appendChild(d)})}
+pg.addEventListener('click',function(e){var b=e.target.closest('.pq');if(!b)return;sel.value=P[b.dataset.i][0];$('contatti').scrollIntoView({behavior:'smooth'});toast('Prodotto selezionato: '+sel.value)});
+show('Tutti');
+sel.innerHTML='<option value="Informazioni generali" selected>Cosa ti interessa?</option><option>Diventare cliente / offerta personalizzata</option><option>Marchio Oro Bianco</option>'+P.map(function(p){return'<option>'+p[0]+'</option>'}).join('');
+document.querySelectorAll('[data-p]').forEach(function(a){a.addEventListener('click',function(){sel.value=a.dataset.p})});
+/* WhatsApp / chiamata */
+if(CFG.wa){var u='https://wa.me/'+CFG.wa+'?text='+encodeURIComponent("Ciao! Vorrei informazioni sui vostri prodotti.");var w=$('wab');w.href=u;w.target='_blank';w.rel='noopener';w.className='wab';w.setAttribute('aria-label','Scrivici su WhatsApp');w.innerHTML='<svg class="i f"><use href="#wa"/></svg>';var cw=$('cwa');cw.href=u;cw.hidden=false;$('cwat').textContent='+'+CFG.wa}
+/* privacy */
+function om(e){e.preventDefault();$('mo').classList.add('open')}function cm(){$('mo').classList.remove('open')}
+$('pp').onclick=om;$('pp2').onclick=om;$('mc').onclick=cm;$('mo').addEventListener('click',function(e){if(e.target===this)cm()});addEventListener('keydown',function(e){if(e.key==='Escape'){cm();tg(false)}});
+$('priv').addEventListener('change',function(){if(this.checked)$('pvl').classList.remove('err')});
+/* modulo */
+$('cf').addEventListener('submit',function(e){e.preventDefault();
+var n=$('nome'),m=$('email'),p=$('priv'),ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m.value.trim());
+n.classList.toggle('fe',!n.value.trim());m.classList.toggle('fe',!ok);$('pvl').classList.toggle('err',!p.checked);
+if(!n.value.trim()||!ok||!p.checked){toast('Compila nome ed email e accetta la privacy.',true);return}
+var d={Nome:n.value.trim(),Attivita:$('att').value.trim()||'-',Email:m.value.trim(),Telefono:$('tel').value.trim()||'-',Interesse:sel.value,Messaggio:$('msg').value.trim()||'-'},f=this;
+var txt='Nome: '+d.Nome+'\nAttività: '+d.Attivita+'\nEmail: '+d.Email+'\nTelefono: '+d.Telefono+'\nInteresse: '+d.Interesse+'\nMessaggio: '+d.Messaggio;
+if(CFG.formKey){d.access_key=CFG.formKey;d.subject='Nuova richiesta dal sito — '+d.Nome;
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){if(j.success){toast('Richiesta inviata. Ti ricontatteremo presto!');f.reset()}else throw 0}).catch(function(){toast('Invio non riuscito. Chiamaci al 0172 740452.',true)})}
+else{if(CFG.wa)window.open('https://wa.me/'+CFG.wa+'?text='+encodeURIComponent('Ciao! Vorrei informazioni.\n\n'+txt),'_blank','noopener');
+else location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent('Richiesta informazioni — '+d.Nome)+'&body='+encodeURIComponent(txt);
+toast('Si apre la tua app per completare l\'invio.');f.reset()}});
+})();
 </script>
-
 </body>
 </html>
