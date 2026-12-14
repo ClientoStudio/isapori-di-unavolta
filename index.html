@@ -78,15 +78,16 @@ h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}h1 
 #oro .k{color:var(--gold)}#oro .ss{color:#c9bba3}
 .ol{list-style:none;margin:24px 0 32px;display:flex;flex-direction:column;gap:12px}.ol li{display:flex;gap:12px;align-items:center}.ol .i{color:var(--gold)}
 #oro .btn{background:var(--gold);color:#1b1008}#oro .btn:hover{background:#e6d28c}
-/* contatti */
-.cd{display:grid;grid-template-columns:.85fr 1.15fr;border-radius:34px;overflow:hidden;border:1px solid rgba(68,39,15,.15);background:var(--card);box-shadow:0 30px 70px rgba(42,26,12,.14)}.cd>*{min-width:0}
-.ci{padding:48px 40px;background:var(--g2);color:#fff}.ci .k{color:#f0dc8a}.ci h2{color:#fff}.ci .cp{border-top-color:rgba(255,255,255,.22)}.ci .cpi{background:rgba(255,255,255,.16);color:#fff}.ci .cpm small{color:rgba(255,255,255,.78)}.ci a.cp:hover{color:#f0dc8a}.ci h2{font-size:clamp(2rem,3.4vw,2.7rem)}
-.cl{display:flex;flex-direction:column;gap:6px;margin-top:26px}
+/* contatti: form prima, riquadro contatti dopo */
+.cd{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:start}.cd>*{min-width:0}
+.fs{padding:44px 40px;background:var(--card);border-radius:32px;border:1px solid rgba(68,39,15,.15);box-shadow:0 24px 60px rgba(42,26,12,.1);display:flex;flex-direction:column;gap:22px}
+.fs h3{font-size:1.65rem}
+.ci{padding:44px 38px;background:var(--g2);color:#fff;border-radius:32px;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 60px rgba(42,26,12,.16)}
+.ci .k{color:#f0dc8a}.ci h2{color:#fff;font-size:clamp(1.9rem,3vw,2.5rem)}.ci .cp{border-top-color:rgba(255,255,255,.22)}.ci .cpi{background:rgba(255,255,255,.16);color:#fff}.ci .cpm small{color:rgba(255,255,255,.78)}.ci a.cp:hover{color:#f0dc8a}
+.cl{display:flex;flex-direction:column;gap:6px;margin-top:24px}
 .cp{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line);transition:color .2s}a.cp:hover{color:var(--g)}
 .cpi{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;color:var(--g);flex-shrink:0}
 .cpm{display:flex;flex-direction:column;min-width:0}.cpm small{font-size:.8rem;color:var(--m)}.cpm span{font-weight:500;overflow-wrap:anywhere}
-.fs{padding:48px 40px;background:var(--card);display:flex;flex-direction:column;gap:22px}
-.fs h3{font-size:1.5rem}
 .lb{display:block;font-weight:600;font-size:.9rem;margin-bottom:8px}
 .r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 input[type=text],input[type=email],input[type=tel],textarea{width:100%;background:var(--bg);border:2px solid transparent;border-radius:14px;padding:14px 16px;color:var(--ink);font:inherit;font-size:16px;outline:none;transition:border-color .2s,background .2s}
@@ -97,17 +98,28 @@ input:focus,textarea:focus{border-color:var(--g);background:#fff}textarea{height
 .chip{display:inline-flex;align-items:center;gap:8px;padding:7px 8px 7px 14px;border-radius:99px;background:var(--g);color:#fff;font-weight:500;font-size:.92rem;animation:pop .3s var(--e)}
 .chip button{width:22px;height:22px;border-radius:50%;border:0;background:rgba(255,255,255,.25);color:#fff;cursor:pointer;line-height:1}
 .pv{display:flex;align-items:center;gap:12px;font-size:.93rem;color:var(--m);cursor:pointer}.pv input{width:20px;height:20px;accent-color:var(--g);flex-shrink:0}.pv.err{color:#d33}.pv a{color:var(--g);text-decoration:underline;text-underline-offset:3px}
-footer{padding:48px 6% 100px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;color:var(--m);font-size:.93rem}
-footer img{height:96px;width:auto}footer .nv{display:flex;gap:24px;flex-wrap:wrap}footer a:hover{color:var(--red)}
+/* footer elegante */
+footer{margin-top:40px;background:#2a1709;color:#f5efe0;border-radius:34px 34px 0 0;border-top:2px solid rgba(211,185,96,.35);padding:56px 6% 108px}
+.ft-in{max-width:1140px;margin:0 auto}
+.ft-top{display:grid;grid-template-columns:1.3fr .9fr 1fr;gap:40px;align-items:start;padding-bottom:36px;border-bottom:1px solid rgba(245,239,224,.14)}
+.ft-brand img{height:68px;width:auto;background:var(--card);padding:8px 12px;border-radius:16px;margin-bottom:14px}
+.ft-brand p{color:#c9bba3;font-size:.94rem;max-width:320px;line-height:1.55}
+.ft-col h4{font-family:'Bricolage Grotesque',sans-serif;font-size:1rem;color:var(--gold);letter-spacing:-.01em;margin-bottom:14px}
+.ft-nv{display:flex;flex-direction:column;gap:10px}
+.ft-nv a{color:#e6dcc8;font-size:.95rem;transition:color .2s,transform .2s;display:inline-block;width:fit-content}
+.ft-nv a:hover{color:var(--gold);transform:translateX(3px)}
+.ft-meta{display:flex;flex-direction:column;gap:8px;color:#c9bba3;font-size:.92rem}
+.ft-meta a:hover{color:var(--gold)}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:24px;color:#a89982;font-size:.86rem}
 .wab{position:fixed;bottom:20px;right:20px;z-index:300;width:58px;height:58px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(42,26,12,.3);transition:transform .3s var(--e)}.wab:hover{transform:scale(1.1)}.wab .i{width:28px;height:28px}.wab.w{background:var(--wa)}
 #cart{position:fixed;left:50%;bottom:22px;z-index:290;display:flex;align-items:center;gap:10px;padding:14px 24px;border-radius:99px;background:var(--br,#44270f);color:#fff;font-weight:600;box-shadow:0 14px 40px rgba(42,26,12,.35);transform:translate(-50%,140%);transition:transform .45s var(--e)}#cart.on{transform:translate(-50%,0)}
 #toast{position:fixed;bottom:92px;right:20px;left:20px;max-width:380px;margin-left:auto;background:var(--ink);color:#fff;padding:14px 20px;border-radius:14px;font-weight:500;opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s;z-index:400}#toast.err{background:#d33}
 .mo{display:none;position:fixed;inset:0;background:rgba(42,26,12,.7);z-index:500;align-items:center;justify-content:center;padding:20px}.mo.open{display:flex}
 .mx{background:var(--card);border-radius:26px;max-width:560px;width:100%;padding:34px;position:relative}.mx h3{font-size:1.8rem;margin-bottom:12px}.mx p{color:var(--m);font-size:.95rem}
 .mx button{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:50%;border:0;cursor:pointer;background:var(--tint)}
-@media(max-width:960px){.hc,.og,.cd{grid-template-columns:1fr}.pg{grid-template-columns:1fr 1fr}.og{gap:36px}.ts{max-width:420px}.ci,.fs{padding:32px 24px}}
+@media(max-width:960px){.hc,.og,.cd{grid-template-columns:1fr}.pg{grid-template-columns:1fr 1fr}.og{gap:36px}.ts{max-width:420px}.ci,.fs{padding:32px 24px}.ft-top{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.bur{display:flex}.nl{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;align-items:stretch;gap:4px;padding:18px;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 20px 50px rgba(42,26,12,.15)}.nl.open{display:flex}.nl a:not(.btn){padding:10px;font-size:1.1rem}.nl .btn{margin-top:6px}}
-@media(max-width:640px){section{padding:64px 18px}#hero{padding:104px 18px 44px;min-height:auto}.logo img{height:46px}.pg{gap:26px 12px}.pm h3{font-size:1.2rem}.pm p{display:none}.ad{padding:8px 14px;font-size:.82rem;right:8px;bottom:8px}.ad span{display:none}.ad::after{content:"Aggiungi"}.ad.on::after{content:"Aggiunto"}.r2{grid-template-columns:1fr}.cats{gap:12px}.cc{aspect-ratio:4/5;border-radius:20px}.cc .tx{left:14px;right:14px;bottom:14px;gap:8px}.cc h3{font-size:clamp(1.22rem,5.2vw,1.6rem);overflow-wrap:break-word}.cc .go{width:34px;height:34px}.cc small{font-size:.82rem}.cd{gap:16px;background:transparent;border:0;box-shadow:none;overflow:visible}.ci,.fs{border-radius:26px;border:1px solid rgba(68,39,15,.15);box-shadow:0 18px 40px rgba(42,26,12,.1)}.btn,.ghost{width:100%}.btn.sm{width:100%}#oro{margin:0 8px;border-radius:28px}footer{flex-direction:column;text-align:center}.ts{max-width:340px}}
+@media(max-width:640px){section{padding:64px 18px}#hero{padding:104px 18px 44px;min-height:auto}.logo img{height:46px}.pg{gap:26px 12px}.pm h3{font-size:1.2rem}.pm p{display:none}.ad{padding:8px 14px;font-size:.82rem;right:8px;bottom:8px}.ad span{display:none}.ad::after{content:"Aggiungi"}.ad.on::after{content:"Aggiunto"}.r2{grid-template-columns:1fr}.cats{gap:12px}.cc{aspect-ratio:4/5;border-radius:20px}.cc .tx{left:14px;right:14px;bottom:14px;gap:8px}.cc h3{font-size:clamp(1.22rem,5.2vw,1.6rem);overflow-wrap:break-word}.cc .go{width:34px;height:34px}.cc small{font-size:.82rem}.cd{gap:18px}.ci,.fs{border-radius:26px;padding:28px 20px}.btn,.ghost{width:100%}.btn.sm{width:100%}#oro{margin:0 8px;border-radius:28px}footer{border-radius:28px 28px 0 0;padding:40px 18px 104px}.ft-top{grid-template-columns:1fr;gap:28px;text-align:center}.ft-brand img{margin:0 auto 12px}.ft-brand p{margin:0 auto}.ft-nv{align-items:center}.ft-bot{flex-direction:column;text-align:center}.ts{max-width:340px}}
 @media(max-width:400px){.pg{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}h1 .ln>span{transform:none}.fade,.rv{opacity:1;transform:none}}
 </style>
@@ -161,15 +173,6 @@ footer img{height:96px;width:auto}footer .nv{display:flex;gap:24px;flex-wrap:wra
 </div></section>
 
 <section id="contatti"><div class="ct"><div class="cd rv">
-<div class="ci">
-<span class="k">Contatti</span><h2>Parliamo della tua fornitura.</h2>
-<div class="cl">
-<a class="cp" id="cwa" href="#" target="_blank" rel="noopener" hidden><div class="cpi"><svg class="i f"><use href="#wa"/></svg></div><div class="cpm"><small>WhatsApp</small><span id="cwat"></span></div></a>
-<a class="cp" href="tel:+390172740452"><div class="cpi"><svg class="i"><use href="#ph"/></svg></div><div class="cpm"><small>Telefono</small><span>+39 0172 740452</span></div></a>
-<a class="cp" href="mailto:info@saporidianavolta.it"><div class="cpi"><svg class="i"><use href="#ml"/></svg></div><div class="cpm"><small>Email</small><span>info@saporidianavolta.it</span></div></a>
-<a class="cp" href="https://www.google.com/maps/search/?api=1&query=Via+Macall%C3%A8+7+Fossano" target="_blank" rel="noopener"><div class="cpi"><svg class="i"><use href="#pin"/></svg></div><div class="cpm"><small>Apri in Maps</small><span>Via Macallè 7, 12045 Fossano (CN)</span></div></a>
-<div class="cp"><div class="cpi"><svg class="i"><use href="#ck"/></svg></div><div class="cpm"><small>Orari</small><span>Lun–Sab 8:00–19:30 · Dom chiuso</span></div></div>
-</div></div>
 <form id="cf" class="fs" novalidate>
 <h3>Richiedi un'offerta</h3>
 <div><span class="lb">Prodotti che ti interessano</span><div class="sel" id="sel"></div></div>
@@ -179,11 +182,49 @@ footer img{height:96px;width:auto}footer .nv{display:flex;gap:24px;flex-wrap:wra
 <label class="pv" id="pvl"><input type="checkbox" id="priv"><span>Accetto la <a href="#" id="pp">Privacy Policy</a></span></label>
 <button type="submit" class="btn">Invia la richiesta <svg class="i"><use href="#ar"/></svg></button>
 </form>
+<div class="ci">
+<span class="k">Contatti</span><h2>Parliamo della tua fornitura.</h2>
+<div class="cl">
+<a class="cp" id="cwa" href="#" target="_blank" rel="noopener" hidden><div class="cpi"><svg class="i f"><use href="#wa"/></svg></div><div class="cpm"><small>WhatsApp</small><span id="cwat"></span></div></a>
+<a class="cp" href="tel:+390172740452"><div class="cpi"><svg class="i"><use href="#ph"/></svg></div><div class="cpm"><small>Telefono</small><span>+39 0172 740452</span></div></a>
+<a class="cp" href="mailto:info@saporidianavolta.it"><div class="cpi"><svg class="i"><use href="#ml"/></svg></div><div class="cpm"><small>Email</small><span>info@saporidianavolta.it</span></div></a>
+<a class="cp" href="https://www.google.com/maps/search/?api=1&query=Via+Macall%C3%A8+7+Fossano" target="_blank" rel="noopener"><div class="cpi"><svg class="i"><use href="#pin"/></svg></div><div class="cpm"><small>Apri in Maps</small><span>Via Macallè 7, 12045 Fossano (CN)</span></div></a>
+<div class="cp"><div class="cpi"><svg class="i"><use href="#ck"/></svg></div><div class="cpm"><small>Orari</small><span>Lun–Sab 8:00–19:30 · Dom chiuso</span></div></div>
+</div></div>
 </div></div></section>
 
-<footer><a href="#hero"><img src="LogoSaporiTrasparente.png" alt="I Sapori di Una Volta"></a>
-<div class="nv"><a href="#prodotti">Prodotti</a><a href="#oro">Oro Bianco</a><a href="#contatti">Contatti</a><a href="#" id="pp2">Privacy</a></div>
-<div>© 2026 I Sapori di Una Volta · Oro Bianco è un marchio registrato</div></footer>
+<footer>
+<div class="ft-in">
+  <div class="ft-top">
+    <div class="ft-brand">
+      <a href="#hero"><img src="LogoSaporiTrasparente.png" alt="I Sapori di Una Volta"></a>
+      <p>Ingrosso di formaggi DOP, salumi e carni piemontesi per ristoranti, botteghe e gastronomie.</p>
+    </div>
+    <div class="ft-col">
+      <h4>Esplora</h4>
+      <div class="ft-nv">
+        <a href="#prodotti">Prodotti</a>
+        <a href="#oro">Oro Bianco</a>
+        <a href="#contatti">Richiedi un'offerta</a>
+        <a href="#" id="pp2">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="ft-col">
+      <h4>Sede e recapiti</h4>
+      <div class="ft-meta">
+        <span>Via Macallè 7, 12045 Fossano (CN)</span>
+        <a href="tel:+390172740452">+39 0172 740452</a>
+        <a href="mailto:info@saporidianavolta.it">info@saporidianavolta.it</a>
+        <span>Lun–Sab 8:00–19:30</span>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <div>© 2026 I Sapori di Una Volta · Oro Bianco è un marchio registrato</div>
+    <div>Forniture gastronomiche del Piemonte</div>
+  </div>
+</div>
+</footer>
 
 <a href="#contatti" id="cart"><svg class="i"><use href="#bag"/></svg><span id="cn"></span><svg class="i"><use href="#ar"/></svg></a>
 <a href="tel:+390172740452" class="wab" id="wab" aria-label="Chiamaci"><svg class="i"><use href="#ph"/></svg></a>
